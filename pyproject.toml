@@ -1,0 +1,6 @@
+[project]
+name = "Patch-fixer"
+version = "0.1.0"
+
+[project.scripts]
+patch-fixer = "main.main:main"
